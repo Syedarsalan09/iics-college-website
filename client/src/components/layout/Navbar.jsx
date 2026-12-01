@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
 import {
@@ -66,7 +65,7 @@ export default function Navbar({ theme, onToggleTheme }) {
           </span>
         </Link>
 
-        <nav className="hidden items-center gap-5 xl:gap-7 lg:flex">
+        <nav className="hidden items-center gap-5 xl:flex xl:gap-7">
           {navItems.map((item) => (
             <NavLink
               key={item.path}
@@ -101,7 +100,7 @@ export default function Navbar({ theme, onToggleTheme }) {
           </Link>
         </nav>
 
-        <div className="flex items-center gap-2 lg:hidden">
+        <div className="flex items-center gap-2 xl:hidden">
           <ThemeButton theme={theme} onToggleTheme={onToggleTheme} />
           <button
             type="button"
@@ -116,7 +115,7 @@ export default function Navbar({ theme, onToggleTheme }) {
       </div>
 
       {menuOpen && (
-        <nav className="mobile-nav border-t border-slate-100 bg-white px-5 py-4 lg:hidden">
+        <nav className="mobile-nav border-t border-slate-100 bg-white px-5 py-4 xl:hidden">
           <div className="mx-auto flex max-w-7xl flex-col gap-1">
             {navItems.map((item) => (
               <NavLink

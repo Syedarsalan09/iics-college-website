@@ -38,13 +38,13 @@ export default function AdminLogin() {
       setAdminToken(result.token);
       navigate(location.state?.from || "/admin/admissions", { replace: true });
     } catch (requestError) {
-      if (requestError instanceof ApiError) {
+      if (requestError instanceof ApiError){
         setError(requestError.message);
-      } else if (requestError instanceof TypeError) {
+      } else if (requestError instanceof TypeError){
         setError(
           "Could not connect to the admin service. Check that the backend is running and try again."
         );
-      } else {
+      }else{
         setError(requestError.message);
       }
     } finally {
