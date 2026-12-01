@@ -1,8 +1,16 @@
 
 # IICS College Website
 
-## 🚀 Live Demo Link
-[Visit Live Website](https://iics-college-website.onrender.com)
+## 🚀 Live Demo
+[Visit Live Website](https://iics-college-frontend.onrender.com)
 
-## 💻 GitHub Repository Link
+## 💻 GitHub Repository
 https://github.com/Syedarsalan09/iics-college-website
+
+## 🛠️ Technologies Used
+- React.js
+- JavaScript
+- CSS
+- Node.js
+- Express.js
+- MongoDB
